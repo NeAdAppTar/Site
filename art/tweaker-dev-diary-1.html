@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Дневник разработки: Tweaker v0.5.0</title>
-    <link rel="icon" href="icon.png" type="image/png">
+    <title>Дневник разработки: NeaTweak v0.5.0</title>
+    <link rel="icon" href="../icon.png" type="image/png">
     
     <!-- Подключаем наш отдельный файл со стилями -->
     <link rel="stylesheet" href="art.css">
@@ -56,10 +56,10 @@
             <a href="/">neadapptar</a>
         </div>
         <div class="nav-links">
-            <a href="aboutme.html">Обо мне</a>
-            <a href="projects.html">Мои проекты</a>
-            <a href="tweaker.html">Tweaker</a>
-            <a href="articles.html">Статьи</a>
+            <a href="../aboutme.html">Обо мне</a>
+            <a href="../projects.html">Мои проекты</a>
+            <a href="../neatweak.html">NeaTweak</a>
+            <a href="../articles.html">Статьи</a>
         </div>
     </nav>
 
@@ -69,11 +69,11 @@
                 <div class="article-meta">
                     <span>19 августа 2026</span>
                 </div>
-                <h1 class="article-title">Дневник разработки: Tweaker v0.5.0?</h1>
+                <h1 class="article-title">Дневник разработки: NeaTweak v0.5.0?</h1>
             </header>
 
             <div class="article-content">
-                <p>Привет! Сегодня я хочу подробно рассказать о текущем состоянии моего проекта <strong>Tweaker</strong>. Это утилита, которую я разрабатываю для тонкой настройки Windows, отключения ненужного мусора и возвращения системе её первозданной отзывчивости. </p>
+                <p>Привет! Сегодня я хочу подробно рассказать о текущем состоянии моего проекта <strong>NeaTweak</strong>. Это утилита, которую я разрабатываю для тонкой настройки Windows, отключения ненужного мусора и возвращения системе её первозданной отзывчивости. </p>
 
                 <p>Недавно интерфейс был полностью переписан с использованием современных компонентов, добавлена удобная боковая панель (NavigationView), и программа доросла до версии <span class="code-tag">0.5.0</span>. Давайте разберем, что уже реализовано и отлично работает.</p>
 
@@ -81,7 +81,7 @@
                 <p>Настройки проводника — это то, с чем мы сталкиваемся каждый день. Я вывел самые раздражающие мелочи в отдельные тумблеры, чтобы их можно было решить в один клик. Прямо из приложения можно перезапустить процесс `explorer.exe`, чтобы изменения вступили в силу мгновенно.</p>
                 
                 <!-- Фотка вкладки Проводник -->
-                <img src="tweaker-dev-diary-1/tweaker-explorer.png" alt="Вкладка Проводник в Tweaker" class="article-image" loading="lazy" decoding="async">
+                <img src="tweaker-dev-diary-1/tweaker-explorer.png" alt="Вкладка Проводник в NeaTweak" class="article-image" loading="lazy" decoding="async">
 
                 <ul>
                     <li><strong>Отображение скрытых элементов:</strong> Включение показа расширений файлов и скрытых папок.</li>
@@ -93,7 +93,7 @@
                 <p>Интерфейс Windows 11 красивый, но иногда его хочется сделать удобнее и строже. В этом разделе я собрал твики для визуальной части системы:</p>
                 
                 <!-- Фотка вкладки Персонализация -->
-                <img src="tweaker-dev-diary-1/tweaker-personalization.png" alt="Вкладка Персонализация в Tweaker" class="article-image" loading="lazy" decoding="async">
+                <img src="tweaker-dev-diary-1/tweaker-personalization.png" alt="Вкладка Персонализация в NeaTweak" class="article-image" loading="lazy" decoding="async">
 
                 <ul>
                     <li>Принудительное включение тёмной темы.</li>
@@ -107,7 +107,7 @@
                 <p>Самый мощный раздел программы. Здесь отключаются функции, которые часто потребляют ресурсы в фоновом режиме или просто мешают продвинутым пользователям. <em>Внимание: некоторые из этих настроек снижают безопасность системы, так что используйте их с умом.</em></p>
                 
                 <!-- Фотка вкладки Система -->
-                <img src="tweaker-dev-diary-1/tweaker-system.png" alt="Вкладка Система в Tweaker" class="article-image" loading="lazy" decoding="async">
+                <img src="tweaker-dev-diary-1/tweaker-system.png" alt="Вкладка Система в NeaTweak" class="article-image" loading="lazy" decoding="async">
 
                 <ul>
                     <li>Полное отключение телеметрии и слежки в Windows.</li>
@@ -119,18 +119,18 @@
                 </ul>
 
                 <h2>🛠️ Восстановление и Удаление UWP</h2>
-                <p>Если система уже начала «тормозить», в Tweaker встроены инструменты для её обслуживания. Больше не нужно запоминать консольные команды.</p>
+                <p>Если система уже начала «тормозить», в NeaTweak встроены инструменты для её обслуживания. Больше не нужно запоминать консольные команды.</p>
                 
                 <!-- Фотка вкладки Восстановление -->
-                <img src="tweaker-dev-diary-1/tweaker-recovery.png" alt="Вкладка Восстановление в Tweaker" class="article-image" loading="lazy" decoding="async">
+                <img src="tweaker-dev-diary-1/tweaker-recovery.png" alt="Вкладка Восстановление в NeaTweak" class="article-image" loading="lazy" decoding="async">
 
                 <p>Через удобные кнопки можно запустить проверку и восстановление системных файлов с помощью утилит <strong>SFC (System File Checker)</strong> и <strong>DISM</strong>. Также реализована очистка папок <span class="code-tag">Temp</span> от скопившегося мусора.</p>
                 
                 <h3>Деблоатер UWP-приложений</h3>
-                <p>В Windows встроено огромное количество UWP-приложений, которые невозможно удалить стандартными средствами. Tweaker сканирует систему и делит все установленные программы на два списка:</p>
+                <p>В Windows встроено огромное количество UWP-приложений, которые невозможно удалить стандартными средствами. NeaTweak сканирует систему и делит все установленные программы на два списка:</p>
                 
                 <!-- Фотка вкладки UWP -->
-                <img src="tweaker-dev-diary-1/tweaker-uwp.png" alt="Вкладка UWP-приложений в Tweaker" class="article-image" loading="lazy" decoding="async">
+                <img src="tweaker-dev-diary-1/tweaker-uwp.png" alt="Вкладка UWP-приложений в NeaTweak" class="article-image" loading="lazy" decoding="async">
 
                 <ul>
                     <li><strong>Обычные приложения:</strong> Безопасны для удаления (калькулятор, погода, карты и т.д.).</li>
@@ -141,7 +141,7 @@
                 <p>В настройках уже есть поддержка смены тем приложения, поддержка русского языка (английский будет реализован в будущем), а также тумблер активации экспериментальных функций.</p>
                 
                 <!-- Фотка вкладки Настройки -->
-                <img src="tweaker-dev-diary-1/tweaker-settings.png" alt="Настройки программы Tweaker" class="article-image" loading="lazy" decoding="async">
+                <img src="tweaker-dev-diary-1/tweaker-settings.png" alt="Настройки программы NeaTweak" class="article-image" loading="lazy" decoding="async">
 
                 <h2>Что дальше?</h2>
                 <p>В будущем я планирую подписать пояснения для некоторых кнопок, расширить функционал, добавить более удобный диспетчер задач и управление установленными программами. Также появится возможность активировать нововведения на инсайдерских сборках системы.</p>
