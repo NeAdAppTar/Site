@@ -1,17 +1,20 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>neadapptar</title>
     <link rel="icon" href="icon.png" type="image/png">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-    
+
     <style>
         @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&display=swap');
 
         /* Общие настройки и сброс стилей */
-        *, *::before, *::after {
+        *,
+        *::before,
+        *::after {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
@@ -19,7 +22,8 @@
 
         body {
             font-family: 'JetBrains Mono', "Fira Code", monospace;
-            background: #020b06; /* Глубокий темный фон */
+            background: #020b06;
+            /* Глубокий темный фон */
             color: #e2e8f0;
             min-height: 100vh;
             display: flex;
@@ -27,7 +31,8 @@
             align-items: flex-start;
             overflow-x: hidden;
             position: relative;
-            padding: 130px 20px 40px; /* Отступ сверху для плавающего navbar */
+            padding: 130px 20px 40px;
+            /* Отступ сверху для плавающего navbar */
         }
 
         /* Эффекты фонового свечения */
@@ -59,26 +64,31 @@
            ========================================= */
         .top-navbar {
             position: fixed;
-            top: 25px; /* Отступ от верхнего края */
+            top: 25px;
+            /* Отступ от верхнего края */
             left: 50%;
-            transform: translateX(-50%); /* Идеальное центрирование */
+            transform: translateX(-50%);
+            /* Идеальное центрирование */
             width: 90%;
             max-width: 800px;
             display: flex;
             justify-content: space-between;
             align-items: center;
             padding: 14px 30px;
-            
+
             /* Эффект Liquid Glass */
             background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%);
             backdrop-filter: blur(25px) saturate(120%);
             -webkit-backdrop-filter: blur(25px) saturate(120%);
             border: 1px solid rgba(255, 255, 255, 0.08);
-            border-top: 1px solid rgba(255, 255, 255, 0.2); /* Блик по верхней кромке */
-            border-left: 1px solid rgba(255, 255, 255, 0.15); /* Блик слева */
-            border-radius: 20px; /* Скругление бокса */
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            /* Блик по верхней кромке */
+            border-left: 1px solid rgba(255, 255, 255, 0.15);
+            /* Блик слева */
+            border-radius: 20px;
+            /* Скругление бокса */
             box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4), inset 0 0 10px rgba(255, 255, 255, 0.05);
-            
+
             z-index: 1000;
         }
 
@@ -133,11 +143,14 @@
 
         @media (max-width: 768px) {
             .nav-links {
-                display: none; /* Скрываем на мобильных для аккуратности */
+                display: none;
+                /* Скрываем на мобильных для аккуратности */
             }
+
             .top-navbar {
                 padding: 14px 25px;
-                justify-content: center; /* Центрируем лого на мобилках */
+                justify-content: center;
+                /* Центрируем лого на мобилках */
             }
         }
 
@@ -175,13 +188,13 @@
             margin-bottom: 20px;
             border: 2px solid #10b981;
             box-shadow: 0 0 20px rgba(16, 185, 129, 0.4);
-            overflow: hidden; 
+            overflow: hidden;
         }
 
         .avatar-placeholder img {
             width: 100%;
             height: 100%;
-            object-fit: cover; 
+            object-fit: cover;
         }
 
         .profile-card h1 {
@@ -362,49 +375,62 @@
                 gap: 20px;
                 padding: 20px;
             }
+
             .cookie-btn {
                 width: 100%;
             }
         }
     </style>
-<style id="performance-overrides">
-/* Lightweight rendering path: avoids large blur layers being repainted while scrolling. */
-.bg-glow {
-    filter: blur(55px) !important;
-    opacity: 0.28 !important;
-    transform: translateZ(0);
-}
-.top-navbar {
-    backdrop-filter: blur(10px) !important;
-    -webkit-backdrop-filter: blur(10px) !important;
-}
-.article-card {
-    backdrop-filter: blur(10px) !important;
-    -webkit-backdrop-filter: blur(10px) !important;
-}
-.article-image, .gallery-item, .grid-card, .project-list-card {
-    content-visibility: auto;
-    contain-intrinsic-size: auto 320px;
-}
-@media (max-width: 768px) {
-    .bg-glow {
-        filter: none !important;
-        opacity: 0.16 !important;
-        transform: none;
-    }
-    .top-navbar, .article-card {
-        backdrop-filter: none !important;
-        -webkit-backdrop-filter: none !important;
-    }
-    .article-card {
-        box-shadow: 0 10px 24px rgba(0,0,0,.34) !important;
-    }
-    .article-image {
-        box-shadow: 0 6px 20px rgba(0,0,0,.32) !important;
-    }
-}
-</style>
+    <style id="performance-overrides">
+        /* Lightweight rendering path: avoids large blur layers being repainted while scrolling. */
+        .bg-glow {
+            filter: blur(55px) !important;
+            opacity: 0.28 !important;
+            transform: translateZ(0);
+        }
+
+        .top-navbar {
+            backdrop-filter: blur(10px) !important;
+            -webkit-backdrop-filter: blur(10px) !important;
+        }
+
+        .article-card {
+            backdrop-filter: blur(10px) !important;
+            -webkit-backdrop-filter: blur(10px) !important;
+        }
+
+        .article-image,
+        .gallery-item,
+        .grid-card,
+        .project-list-card {
+            content-visibility: auto;
+            contain-intrinsic-size: auto 320px;
+        }
+
+        @media (max-width: 768px) {
+            .bg-glow {
+                filter: none !important;
+                opacity: 0.16 !important;
+                transform: none;
+            }
+
+            .top-navbar,
+            .article-card {
+                backdrop-filter: none !important;
+                -webkit-backdrop-filter: none !important;
+            }
+
+            .article-card {
+                box-shadow: 0 10px 24px rgba(0, 0, 0, .34) !important;
+            }
+
+            .article-image {
+                box-shadow: 0 6px 20px rgba(0, 0, 0, .32) !important;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
     <!-- Фоновые эффекты свечения -->
@@ -419,7 +445,6 @@
         <div class="nav-links">
             <a href="aboutme.html">Обо мне</a>
             <a href="projects.html">Мои проекты</a>
-            <a href="neatweak.html">NeaTweak</a>  
             <a href="articles.html">Статьи</a>
         </div>
     </nav>
@@ -452,13 +477,6 @@
                 <span class="card-link">git clone repos →</span>
             </a>
 
-            <a href="neatweak.html" class="grid-card">
-                <div class="card-icon"><i class="devicon-windows8-original"></i></div>
-                <h3>NeaTweak</h3>
-                <p><span class="comment">// Абсолютный контроль над Windows.</span></p>
-                <span class="card-link">run neatweak.exe →</span>
-            </a>
-
             <a href="articles.html" class="grid-card">
                 <div class="card-icon"><i class="devicon-markdown-original"></i></div>
                 <h3>Статьи</h3>
@@ -486,7 +504,7 @@
 
     <!-- Скрипт для работы Cookie -->
     <script>
-        document.addEventListener("DOMContentLoaded", function() {
+        document.addEventListener("DOMContentLoaded", function () {
             const banner = document.getElementById("cookie-banner");
             const btn = document.getElementById("cookie-btn");
 
@@ -496,7 +514,7 @@
                 }, 500);
             }
 
-            btn.addEventListener("click", function() {
+            btn.addEventListener("click", function () {
                 localStorage.setItem("cookieConsent", "true");
                 banner.classList.remove("show");
             });
@@ -505,16 +523,20 @@
 
     <!-- Yandex.Metrika counter -->
     <script type="text/javascript">
-        (function(m,e,t,r,i,k,a){
-            m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-            m[i].l=1*new Date();
-            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-            k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-        })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=110603899', 'ym');
+        (function (m, e, t, r, i, k, a) {
+            m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+            m[i].l = 1 * new Date();
+            for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+            k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+        })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=110603899', 'ym');
 
-        ym(110603899, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+        ym(110603899, 'init', { ssr: true, webvisor: true, clickmap: true, ecommerce: "dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce: true, trackLinks: true });
     </script>
-    <noscript><div><img src="https://mc.yandex.ru/watch/110603899" style="position:absolute; left:-9999px;" alt="" / loading="lazy" decoding="async"></div></noscript>
+    <noscript>
+        <div><img src="https://mc.yandex.ru/watch/110603899" style="position:absolute; left:-9999px;" alt="" /
+                loading="lazy" decoding="async"></div>
+    </noscript>
     <!-- /Yandex.Metrika counter -->
 </body>
+
 </html>
